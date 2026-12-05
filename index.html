@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Julio Fernandes — Aulas de Guitarra Personalizadas</title>
+  <meta name="description" content="Mentoria individual de guitarra com Julio Fernandes. Aulas personalizadas, online e presenciais, construídas em torno do seu som, repertório e objetivos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Julio Fernandes — Início">
+        <span>Julio</span><span class="brand__accent">Fernandes</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#aulas">Aulas</a></li>
+          <li><a href="#metodo">Método</a></li>
+          <li><a href="#comunidade">Comunidade</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="shows.html">Shows</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#agendar" class="btn btn--primary btn--sm">Agendar Aula</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" aria-label="Menu móvel" data-mobile-nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#aulas">Aulas</a>
+    <a href="#metodo">Método</a>
+    <a href="#comunidade">Comunidade</a>
+    <a href="#faq">FAQ</a>
+    <a href="shows.html">Contato para Shows</a>
+    <a href="#agendar" class="btn btn--primary btn--full">Agendar Primeira Aula</a>
+  </nav>
+
+  <main>
+    <!-- 1. Hero Full-Bleed Video -->
+    <section class="hero hero--video">
+      <div class="hero-media-bg" aria-hidden="true">
+        <video
+          class="hero-bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/hero-violao-poster.jpg"
+          data-hero-video
+        >
+          <source src="assets/hero-violao.mp4" type="video/mp4">
+        </video>
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <div class="container hero-foreground">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge__star" aria-hidden="true">✦</span>
+            <span>500K+ Seguidores · 10 Anos de Palco</span>
+          </div>
+
+          <h1 class="hero-title">
+            Domine a Guitarra com Aulas <em>Personalizadas</em> no Seu Estilo
+          </h1>
+
+          <p class="hero-subtitle">
+            Mentoria individual com Julio Fernandes — guitarrista, compositor e professor acompanhado por centenas de milhares de músicos. Construída em torno do seu som, do seu repertório e dos seus objetivos.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#agendar" class="btn btn--primary">
+              <span>Agendar Primeira Aula</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <div class="price-pill" aria-label="Valores das aulas">
+              <span><strong>R$ 250</strong> / hora</span>
+              <span class="price-pill__sep" aria-hidden="true"></span>
+              <span><strong>R$ 140</strong> / 30 min</span>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-item__value">500K+</span>
+              <span class="metric-item__label">Seguidores</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-item__value">10+ anos</span>
+              <span class="metric-item__label">De Palco</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-item__value">Todos os níveis</span>
+              <span class="metric-item__label">Bem-vindos</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#sobre" class="scroll-cue" aria-label="Rolar para conhecer a história">
+          <span>Explorar</span>
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Sobre / A História -->
+    <section id="sobre" class="section section--cream">
+      <div class="container">
+        <div class="story-grid reveal">
+          <div class="story-media">
+            <div class="story-photo">
+              <img src="assets/about-hands.jpg" alt="Detalhe das mãos tocando guitarra elétrica em luz natural suave">
+            </div>
+            <div class="story-badge">
+              <span class="story-badge__num">10+</span>
+              <span class="story-badge__text">Anos de Palco</span>
+            </div>
+          </div>
+
+          <div class="story-copy">
+            <span class="eyebrow">A História</span>
+            <h2 class="section-heading">Música moldada em palcos reais, ensinada com <em>intenção</em>.</h2>
+            <p>
+              Julio Fernandes construiu sua trajetória nos palcos e estúdios ao longo de mais de uma década — unindo precisão técnica, sensibilidade musical e uma didática clara que vai direto ao ponto.
+            </p>
+            <p>
+              Cada aula é planejada individualmente para destravar sua técnica, afinar seu timbre e fazer você tocar com confiança as músicas que realmente ama, sem roteiros engessados.
+            </p>
+            <div class="story-actions">
+              <a href="#agendar" class="btn btn--primary">Começar minha jornada</a>
+              <a href="shows.html" class="btn btn--outline">Contratar para Shows</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Aulas & Programas -->
+    <section id="aulas" class="section section--ivory">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="eyebrow">Aulas &amp; Programas</span>
+          <h2 class="section-heading">Programas sob medida para cada <em>guitarrista</em>.</h2>
+          <p class="section-lead">
+            Escolha a trilha que melhor acompanha o seu momento atual — todas as aulas são 100% individuais e adaptadas ao seu ritmo.
+          </p>
+        </div>
+
+        <div class="programs-grid reveal">
+          <article class="program-card">
+            <div class="program-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3 class="program-card__title">Aulas Particulares</h3>
+            <p class="program-card__desc">Acompanhamento 1 a 1 focado nos seus objetivos — técnica, harmonia, timbre e repertório.</p>
+          </article>
+
+          <article class="program-card">
+            <div class="program-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+                <circle cx="18" cy="16" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="program-card__title">Base para Iniciantes</h3>
+            <p class="program-card__desc">Postura correta, ritmo sólido e suas primeiras músicas completas desde as primeiras semanas.</p>
+          </article>
+
+          <article class="program-card">
+            <div class="program-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="program-card__title">Mentoria Avançada</h3>
+            <p class="program-card__desc">Improvisação, fraseado expressivo, dinâmica de palco e construção de identidade sonora.</p>
+          </article>
+
+          <article class="program-card">
+            <div class="program-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="program-card__title">Aulas Online</h3>
+            <p class="program-card__desc">Áudio de estúdio em alta definição, material em PDF e gravação de apoio para estudar de qualquer lugar.</p>
+          </article>
+
+          <article class="program-card">
+            <div class="program-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="M2 2l7.586 7.586"></path>
+              </svg>
+            </div>
+            <h3 class="program-card__title">Composição &amp; Arranjo</h3>
+            <p class="program-card__desc">Transforme ideias em riffs, progressões autorais e arranjos prontos para gravar ou tocar ao vivo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Diferenciais -->
+    <section id="metodo" class="section section--cream">
+      <div class="container">
+        <div class="why-layout reveal">
+          <div>
+            <span class="eyebrow">Por que Julio Fernandes</span>
+            <h2 class="section-heading">Um padrão de ensino tão sério quanto a sua <em>música</em>.</h2>
+            <p class="section-lead">
+              Mais do que exercícios mecânicos: um método claro, humano e estruturado para você sentir evolução real a cada encontro.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <div class="pillar-cell">
+              <span class="pillar-cell__num">01</span>
+              <h3 class="pillar-cell__title">Instrução Experiente</h3>
+              <p class="pillar-cell__desc">Mais de uma década de experiência em palcos e estúdios aplicada diretamente ao seu aprendizado.</p>
+            </div>
+
+            <div class="pillar-cell">
+              <span class="pillar-cell__num">02</span>
+              <h3 class="pillar-cell__title">Horários Flexíveis</h3>
+              <p class="pillar-cell__desc">Manhãs, noites e opções sob consulta, pensados para encaixar na sua rotina sem atrito.</p>
+            </div>
+
+            <div class="pillar-cell">
+              <span class="pillar-cell__num">03</span>
+              <h3 class="pillar-cell__title">Plano Personalizado</h3>
+              <p class="pillar-cell__desc">Roteiro desenhado para o seu nível, estilo favorito e tempo disponível de estudo semanal.</p>
+            </div>
+
+            <div class="pillar-cell">
+              <span class="pillar-cell__num">04</span>
+              <h3 class="pillar-cell__title">Repertório Sob Medida</h3>
+              <p class="pillar-cell__desc">A técnica sempre conectada às músicas que inspiram você — do blues e rock ao pop e MPB.</p>
+            </div>
+
+            <div class="pillar-cell">
+              <span class="pillar-cell__num">05</span>
+              <h3 class="pillar-cell__title">Todos os Níveis</h3>
+              <p class="pillar-cell__desc">Do primeiro acorde ao preparo para gravações, audições e apresentações ao vivo.</p>
+            </div>
+
+            <div class="pillar-cell">
+              <span class="pillar-cell__num">06</span>
+              <h3 class="pillar-cell__title">Presencial e Online</h3>
+              <p class="pillar-cell__desc">Mesma qualidade de escuta e acompanhamento, tanto no estúdio quanto por vídeo ao vivo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Comunidade & Depoimentos -->
+    <section id="comunidade" class="section section--ivory">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="eyebrow">Comunidade</span>
+          <h2 class="section-heading">Aprovado por músicos no <em>mundo todo</em>.</h2>
+          <p class="section-lead">
+            Uma comunidade ativa no Instagram, YouTube e TikTok que acompanha as performances e permanece pela didática.
+          </p>
+
+          <div class="social-stats" aria-label="Números da comunidade">
+            <span>Instagram <strong>320K</strong></span>
+            <span aria-hidden="true">·</span>
+            <span>YouTube <strong>110K</strong></span>
+            <span aria-hidden="true">·</span>
+            <span>TikTok <strong>85K</strong></span>
+          </div>
+        </div>
+
+        <div class="testimonials-grid reveal">
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-card__quote-mark" aria-hidden="true">“</div>
+              <p class="testimonial-card__text">
+                Em três meses com o Julio eu destravei a improvisação que tentava aprender sozinho há anos. A forma como ele conecta teoria e musicalidade muda tudo.
+              </p>
+            </div>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Rafael Mendes</span>
+              <span class="testimonial-card__meta">Aluno de Mentoria Avançada · Online</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-card__quote-mark" aria-hidden="true">“</div>
+              <p class="testimonial-card__text">
+                Comecei do zero absoluto e tinha receio de não conseguir evoluir. As aulas são leves, organizadas e hoje já toco minhas músicas favoritas do início ao fim.
+              </p>
+            </div>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Camila Duarte</span>
+              <span class="testimonial-card__meta">Aluna de Base para Iniciantes · Presencial</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-card__quote-mark" aria-hidden="true">“</div>
+              <p class="testimonial-card__text">
+                Além da técnica, o Julio me ajudou a acertar o timbre e montar os arranjos do meu primeiro EP. É raro encontrar um professor com tanta vivência real de palco.
+              </p>
+            </div>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Lucas Ribeiro</span>
+              <span class="testimonial-card__meta">Aluno de Composição &amp; Arranjo · Online</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Agendamento -->
+    <section id="agendar" class="section section--cream-soft">
+      <div class="container">
+        <div class="booking-grid reveal">
+          <div>
+            <span class="eyebrow">Agende sua Aula</span>
+            <h2 class="section-heading">Um formulário. A uma aula de <em>começar</em>.</h2>
+            <p class="section-lead">
+              Conte um pouco sobre o seu momento musical e escolha o formato ideal. Você receberá as opções de horário e a confirmação diretamente por e-mail.
+            </p>
+
+            <ul class="check-list">
+              <li>
+                <span class="check-list__icon" aria-hidden="true">✓</span>
+                <span>Consulta inicial gratuita de 15 minutos</span>
+              </li>
+              <li>
+                <span class="check-list__icon" aria-hidden="true">✓</span>
+                <span>Opções presenciais e online em alta definição</span>
+              </li>
+              <li>
+                <span class="check-list__icon" aria-hidden="true">✓</span>
+                <span>Remarcação flexível com 24h de antecedência</span>
+              </li>
+            </ul>
+
+            <div class="shows-callout">
+              <h3 class="shows-callout__title">Quer contratar Julio Fernandes para um show?</h3>
+              <p class="shows-callout__text">
+                Para festivais, casas de show, eventos corporativos ou apresentações privadas, acesse a página dedicada à produção.
+              </p>
+              <a href="shows.html" class="shows-callout__link">
+                <span>Ir para Contato para Shows</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form data-booking-form="aulas" novalidate>
+              <div class="form-grid">
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="aula-nome">Nome completo</label>
+                  <input class="form-input" id="aula-nome" name="nome" type="text" placeholder="Seu nome" required>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="aula-email">E-mail</label>
+                  <input class="form-input" id="aula-email" name="email" type="email" placeholder="voce@exemplo.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="aula-nivel">Seu nível atual</label>
+                  <select class="form-select" id="aula-nivel" name="nivel" required>
+                    <option value="">Selecione...</option>
+                    <option value="iniciante">Iniciante (do zero)</option>
+                    <option value="intermediario">Intermediário</option>
+                    <option value="avancado">Avançado</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="aula-formato">Formato desejado</label>
+                  <select class="form-select" id="aula-formato" name="formato" required>
+                    <option value="">Selecione...</option>
+                    <option value="online-60">Online · 1 hora (R$ 250)</option>
+                    <option value="online-30">Online · 30 min (R$ 140)</option>
+                    <option value="presencial-60">Presencial · 1 hora (R$ 250)</option>
+                  </select>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="aula-objetivo">Estilos e objetivos (opcional)</label>
+                  <textarea class="form-textarea" id="aula-objetivo" name="objetivo" placeholder="Conte quais estilos você curte e o que gostaria de conquistar na guitarra..."></textarea>
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn--primary btn--full">Confirmar Agendamento</button>
+                <p class="form-note">Sem compromisso inicial · Retorno em até 24 horas úteis.</p>
+              </div>
+
+              <div class="form-feedback" role="status" aria-live="polite" data-form-feedback></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section id="faq" class="section section--ivory">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="eyebrow">Perguntas Frequentes</span>
+          <h2 class="section-heading">Os detalhes, sem <em>complicação</em>.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <button class="faq-trigger" type="button" aria-expanded="true">
+              <span>Como funciona a primeira aula?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Antes da primeira aula completa, fazemos uma conversa rápida de 15 minutos para alinhar seu nível, suas referências musicais e definir um plano claro de evolução já para o primeiro encontro.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Preciso ter equipamento profissional para começar?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Não. Basta uma guitarra (ou violão, se estiver iniciando), um afinador e vontade de praticar. Para aulas online, um notebook ou celular com câmera e conexão estável já funcionam muito bem — também orientamos sobre regulagem e equipamento.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Qual é a duração e frequência recomendada das aulas?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Você pode escolher sessões de 30 minutos (R$ 140) ou 1 hora (R$ 250). A maioria dos alunos faz um encontro semanal para manter constância e ter tempo de consolidar o estudo entre as aulas.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Posso remarcar meu horário se surgir um imprevisto?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Sim. Avisando com pelo menos 24 horas de antecedência, reagendamos sua aula sem custo adicional para outro horário disponível na semana.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Como contratar Julio Fernandes para shows e eventos?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content">
+                  Temos uma página exclusiva para produtores e contratantes com formatos de show, informações de rider e formulário direto de orçamento. <a href="shows.html" style="color: var(--accent-gold-text); font-weight: 600; text-decoration: underline;">Acesse a página de Shows aqui.</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span>Julio</span><span class="brand__accent">Fernandes</span>
+          </a>
+          <p class="footer-tagline">
+            Aulas personalizadas de guitarra e apresentações ao vivo com Julio Fernandes. Técnica, musicalidade e propósito para quem leva música a sério.
+          </p>
+          <div class="footer-socials" aria-label="Redes sociais">
+            <a class="social-link" href="#comunidade" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a class="social-link" href="#comunidade" aria-label="YouTube">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+            <a class="social-link" href="#comunidade" aria-label="TikTok">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#aulas">Aulas &amp; Programas</a></li>
+            <li><a href="#metodo">Método</a></li>
+            <li><a href="#faq">Perguntas Frequentes</a></li>
+            <li><a href="shows.html">Contato para Shows</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Contato</h3>
+          <a href="mailto:contato@juliofernandes.com.br" class="footer-contact-email">contato@juliofernandes.com.br</a>
+          <div>
+            <a href="#agendar" class="btn btn--primary btn--sm">Agendar Aula</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Julio Fernandes. Todos os direitos reservados.</span>
+        <span>Domine o seu som.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
