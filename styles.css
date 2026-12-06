@@ -4,6 +4,24 @@
            Dourado Mel Queimado (#C88A36), Champanhe (#E5DCCB)
    ========================================================================== */
 
+@font-face {
+  font-family: "Cormorant Garamond Fallback";
+  src: local("Liberation Serif"), local("Times New Roman"), local("DejaVu Serif"), local("Georgia");
+  size-adjust: 86%;
+  ascent-override: 104%;
+  descent-override: 32%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Liberation Sans"), local("Arial"), local("Roboto"), local("DejaVu Sans");
+  size-adjust: 107%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+
 :root {
   --bg-ivory: #FAF8F4;
   --bg-cream: #F3EDE2;
@@ -17,15 +35,15 @@
 
   --text-primary: #1C1917;
   --text-secondary: #57524C;
-  --text-muted: #7A736B;
+  --text-muted: #635D56;
 
   --accent-gold: #C88A36;
   --accent-gold-hover: #B47827;
-  --accent-gold-text: #A46B1E;
+  --accent-gold-text: #9E6519;
   --accent-gold-soft: rgba(200, 138, 54, 0.11);
 
-  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", "Cormorant Garamond Fallback", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Inter Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   --radius-sm: 10px;
   --radius-md: 16px;
@@ -140,7 +158,7 @@ p {
 .section-heading em {
   font-style: italic;
   font-weight: 600;
-  color: var(--accent-gold);
+  color: var(--accent-gold-text);
 }
 
 .section-lead {
@@ -246,7 +264,7 @@ p {
 }
 
 .brand__accent {
-  color: var(--accent-gold);
+  color: var(--accent-gold-text);
   font-weight: 500;
 }
 
@@ -371,12 +389,24 @@ p {
   background-color: var(--bg-ivory);
 }
 
+.hero-bg-poster,
 .hero-bg-video {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: right center;
   display: block;
+}
+
+.hero-bg-video {
+  opacity: 0;
+  transition: opacity 420ms ease;
+}
+
+.hero-bg-video.is-playing {
+  opacity: 1;
 }
 
 .hero-bg-overlay {
@@ -444,7 +474,7 @@ p {
 .hero-title em {
   font-style: italic;
   font-weight: 600;
-  color: var(--accent-gold);
+  color: var(--accent-gold-text);
 }
 
 .hero-subtitle {
@@ -590,7 +620,7 @@ p {
   font-size: 26px;
   font-weight: 700;
   line-height: 1;
-  color: var(--accent-gold);
+  color: var(--accent-gold-text);
 }
 
 .story-badge__text {

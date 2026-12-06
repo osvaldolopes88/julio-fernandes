@@ -1,11 +1,35 @@
 (() => {
-  // Reduced-motion handling for seamless looping hero video
+  // Deferred seamless looping hero video (keeps initial LCP fast on mobile)
   const heroVideo = document.querySelector('[data-hero-video]');
-  if (heroVideo) {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      heroVideo.pause();
-    } else {
+  if (heroVideo && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const startHeroVideo = () => {
+      const src = heroVideo.getAttribute('data-src');
+      if (!src || heroVideo.dataset.loaded) return;
+      heroVideo.dataset.loaded = 'true';
+      heroVideo.src = src;
+      heroVideo.load();
+      heroVideo.addEventListener(
+        'playing',
+        () => {
+          heroVideo.classList.add('is-playing');
+        },
+        { once: true }
+      );
       heroVideo.play().catch(() => {});
+    };
+
+    const scheduleVideo = () => {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(startHeroVideo, { timeout: 1200 });
+      } else {
+        setTimeout(startHeroVideo, 250);
+      }
+    };
+
+    if (document.readyState === 'complete') {
+      scheduleVideo();
+    } else {
+      window.addEventListener('load', scheduleVideo, { once: true });
     }
   }
 
