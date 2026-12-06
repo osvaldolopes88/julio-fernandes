@@ -5,20 +5,47 @@
    ========================================================================== */
 
 @font-face {
-  font-family: "Cormorant Garamond Fallback";
-  src: local("Liberation Serif"), local("Times New Roman"), local("DejaVu Serif"), local("Georgia");
-  size-adjust: 86%;
-  ascent-override: 104%;
-  descent-override: 32%;
+  font-family: "Cormorant Fallback";
+  src: local("Times New Roman"), local("Liberation Serif");
+  size-adjust: 83%;
+  ascent-override: 100%;
+  descent-override: 31%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Cormorant Fallback Alt";
+  src: local("DejaVu Serif"), local("Georgia");
+  size-adjust: 74%;
+  ascent-override: 108%;
+  descent-override: 33%;
   line-gap-override: 0%;
 }
 
 @font-face {
   font-family: "Inter Fallback";
-  src: local("Liberation Sans"), local("Arial"), local("Roboto"), local("DejaVu Sans");
+  src: local("Arial"), local("Liberation Sans");
   size-adjust: 107%;
   ascent-override: 90%;
   descent-override: 22%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Inter Fallback Roboto";
+  src: local("Roboto");
+  size-adjust: 100%;
+  ascent-override: 97%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Inter Fallback DejaVu";
+  src: local("DejaVu Sans");
+  size-adjust: 94%;
+  ascent-override: 103%;
+  descent-override: 25%;
   line-gap-override: 0%;
 }
 
@@ -42,8 +69,8 @@
   --accent-gold-text: #9E6519;
   --accent-gold-soft: rgba(200, 138, 54, 0.11);
 
-  --font-serif: "Cormorant Garamond", "Cormorant Garamond Fallback", Georgia, "Times New Roman", serif;
-  --font-sans: "Inter", "Inter Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", "Cormorant Fallback", "Cormorant Fallback Alt", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Inter Fallback", "Inter Fallback Roboto", "Inter Fallback DejaVu", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   --radius-sm: 10px;
   --radius-md: 16px;
