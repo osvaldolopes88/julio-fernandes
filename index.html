@@ -448,7 +448,11 @@
           </div>
 
           <div class="form-card">
-            <form data-booking-form="aulas" novalidate>
+            <form action="https://api.web3forms.com/submit" method="POST" data-booking-form="aulas" novalidate>
+              <input type="hidden" name="access_key" value="1358605a-b20b-4093-9c50-ba6041ff7bd4">
+              <input type="hidden" name="subject" value="Novo pré-agendamento de aula - Julio Fernandes">
+              <input type="hidden" name="from_name" value="Site Julio Fernandes (Aulas)">
+              <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
               <div class="form-grid">
                 <div class="form-group form-group--full">
                   <label class="form-label" for="aula-nome">Nome completo</label>

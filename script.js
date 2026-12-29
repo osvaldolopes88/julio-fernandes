@@ -76,11 +76,14 @@
     });
   });
 
-  // Form submission handler (preview feedback)
+  // Form submission handler (Web3Forms)
   const forms = document.querySelectorAll('[data-booking-form]');
   forms.forEach((form) => {
     const feedback = form.querySelector('[data-form-feedback]');
-    form.addEventListener('submit', (e) => {
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const defaultBtnText = submitBtn ? submitBtn.textContent : '';
+
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (!form.checkValidity()) {
         form.reportValidity();
@@ -92,13 +95,46 @@
       const isShowsForm = form.getAttribute('data-booking-form') === 'shows';
 
       if (feedback) {
-        feedback.innerHTML = isShowsForm
-          ? `<strong>Solicitação recebida, ${firstName}!</strong> Nossa produção de shows analisará a data e os detalhes do evento e retornará em até 24 horas úteis.`
-          : `<strong>Pré-agendamento enviado, ${firstName}!</strong> Você receberá a confirmação de horários e o link da consulta inicial gratuita de 15 minutos no seu e-mail.`;
-        feedback.classList.add('is-visible');
+        feedback.classList.remove('is-visible');
+        feedback.textContent = '';
       }
 
-      form.reset();
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Enviando...';
+      }
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form)
+        });
+        const data = await response.json().catch(() => ({}));
+
+        if (!response.ok || !data.success) {
+          throw new Error(data.message || 'Falha no envio do formulário.');
+        }
+
+        if (feedback) {
+          feedback.innerHTML = isShowsForm
+            ? `<strong>Solicitação recebida, ${firstName}!</strong> Nossa produção de shows analisará a data e os detalhes do evento e retornará em até 24 horas úteis.`
+            : `<strong>Pré-agendamento enviado, ${firstName}!</strong> Você receberá a confirmação de horários e o link da consulta inicial gratuita de 15 minutos no seu e-mail.`;
+          feedback.classList.add('is-visible');
+        }
+
+        form.reset();
+      } catch (_error) {
+        if (feedback) {
+          feedback.innerHTML = '<strong>Não foi possível enviar agora.</strong> Tente novamente em instantes ou envie diretamente para <strong>profjuliofernandesmusic@gmail.com</strong>.';
+          feedback.classList.add('is-visible');
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = defaultBtnText;
+        }
+      }
     });
   });
 
